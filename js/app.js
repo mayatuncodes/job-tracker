@@ -1,6 +1,6 @@
-// ===============================
+
 // Select elements
-// ===============================
+
 const jobCards = document.querySelectorAll(".job-card");
 
 const totalCount = document.getElementById("total-count");
@@ -11,9 +11,9 @@ const allTab = document.getElementById("all-tab");
 const interviewTab = document.getElementById("interview-tab");
 const rejectedTab = document.getElementById("rejected-tab");
 
-// ===============================
+
 // Update dashboard counts
-// ===============================
+
 function updateCount() {
   let interview = 0;
   let rejected = 0;
@@ -28,9 +28,9 @@ function updateCount() {
   rejectedCount.textContent = rejected;
 }
 
-// ===============================
+
 // Filter jobs by status
-// ===============================
+
 function filterJobs(status) {
   jobCards.forEach((card) => {
     if (status === "all") {
@@ -43,9 +43,9 @@ function filterJobs(status) {
   });
 }
 
-// ===============================
+
 // Card button actions
-// ===============================
+
 jobCards.forEach((card) => {
   const interviewBtn = card.querySelector(".interview-btn");
   const rejectedBtn = card.querySelector(".rejected-btn");
@@ -81,14 +81,14 @@ jobCards.forEach((card) => {
   });
 });
 
-// ===============================
+
 // Tabs actions
-// ===============================
+
 allTab.addEventListener("click", () => filterJobs("all"));
 interviewTab.addEventListener("click", () => filterJobs("interview"));
 rejectedTab.addEventListener("click", () => filterJobs("rejected"));
 
-// ===============================
+
 // Initial count load
-// ===============================
+
 updateCount();
